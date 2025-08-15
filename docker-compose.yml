@@ -1,0 +1,9 @@
+services:
+  one:
+    build: service_one/
+    volumes:
+      - ./service_one/main_one.py:/main_one.py
+  two:
+    build: service_two/
+    volumes:
+      - ./service_two/main_two.py:/main_two.py
